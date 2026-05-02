@@ -21,7 +21,7 @@ class ProfileActivity : AppCompatActivity() {
 
         // Language options
         val languages = arrayOf(
-            "తెలుగు",        // Telugu
+            "తెలుగు",        // Telugu 
             "हिन्दी",        // Hindi
             "தமிழ்",         // Tamil
             "ಕನ್ನಡ",         // Kannada
